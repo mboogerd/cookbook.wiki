@@ -13,3 +13,12 @@ The goal of this wiki is to provide an exhaustive overview of the minimally requ
 * [Functional - and reactive domain modeling](http://debasishg.blogspot.nl/)
 * [Rich Hickey - Simple made easy](https://www.infoq.com/presentations/Simple-Made-Easy/)
 * [Bartosz Milewski - Category theory](https://www.youtube.com/channel/UC8BtBl8PNgd3vWKtm2yJ7aA)
+
+**Document best-practices**
+* Enum - what style
+* Monocle - Updating aggregates (lenses)
+* Shapeless - Polymorphic types (HList and Record)
+* Scalacheck - property based testing
+* Discipline - lawful testing
+* Cats - Core typeclasses
+* Scalaz (Validation/Task)
